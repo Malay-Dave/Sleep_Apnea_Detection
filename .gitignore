@@ -1,0 +1,15 @@
+datasets/Data/*
+datasets/Dataset/*
+
+!datasets/Visualizations/*.pdf
+
+__pycache__/
+*.py[cod]
+venv/
+.env
+.vscode/
+.DS_Store
+
+!datasets/Data/.gitkeep
+!datasets/Dataset/.gitkeep
+!datasets/Visualizations/.gitkeep
